@@ -7,7 +7,9 @@
 * Falling
 * Casting
 * Dead
+
 ***
+
 ## Vars
 * state
 * isWarping
